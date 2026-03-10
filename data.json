@@ -1,0 +1,58 @@
+[
+    {
+        "id": 1,
+        "name": "Manzana Roja",
+        "price": 450,
+        "category": "Frutas",
+        "image": "https://images.unsplash.com/photo-1560806887-1e4cd0b6bcc6?q=80&w=400&auto=format&fit=crop"
+    },
+    {
+        "id": 2,
+        "name": "Banana",
+        "price": 300,
+        "category": "Frutas",
+        "image": "https://images.unsplash.com/photo-1571501679680-de32f1e7aad4?q=80&w=400&auto=format&fit=crop"
+    },
+    {
+        "id": 3,
+        "name": "Leche Entera 1L",
+        "price": 1200,
+        "category": "Lácteos",
+        "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?q=80&w=400&auto=format&fit=crop"
+    },
+    {
+        "id": 4,
+        "name": "Pan Lactal",
+        "price": 1800,
+        "category": "Despensa",
+        "image": "https://images.unsplash.com/photo-1598373182133-52452814b62d?q=80&w=400&auto=format&fit=crop"
+    },
+    {
+        "id": 5,
+        "name": "Coca Cola 1.5L",
+        "price": 2500,
+        "category": "Bebidas",
+        "image": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?q=80&w=400&auto=format&fit=crop"
+    },
+    {
+        "id": 6,
+        "name": "Queso Cremoso",
+        "price": 6500,
+        "category": "Lácteos",
+        "image": "https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?q=80&w=400&auto=format&fit=crop"
+    },
+    {
+        "id": 7,
+        "name": "Tomate Redondo",
+        "price": 900,
+        "category": "Verduras",
+        "image": "https://images.unsplash.com/photo-1592924357228-91a4daadcfea?q=80&w=400&auto=format&fit=crop"
+    },
+    {
+        "id": 8,
+        "name": "Fideos Tallarines",
+        "price": 850,
+        "category": "Despensa",
+        "image": "https://images.unsplash.com/photo-1612882855797-2101ae11c2b5?q=80&w=400&auto=format&fit=crop"
+    }
+]

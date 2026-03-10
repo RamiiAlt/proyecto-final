@@ -1,0 +1,86 @@
+<!DOCTYPE strict>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshMarket - Tu Supermercado Online</title>
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <header class="header">
+        <div class="logo">
+            <i class="bi bi-cart4"></i>
+            <h1>Fresh<span>Market</span></h1>
+        </div>
+        <nav class="nav-filters">
+            <button class="filter-btn active" data-category="Todos">Todos</button>
+            <button class="filter-btn" data-category="Frutas">Frutas</button>
+            <button class="filter-btn" data-category="Verduras">Verduras</button>
+            <button class="filter-btn" data-category="Lácteos">Lácteos</button>
+            <button class="filter-btn" data-category="Despensa">Despensa</button>
+            <button class="filter-btn" data-category="Bebidas">Bebidas</button>
+        </nav>
+        <div class="cart-icon" id="cart-button">
+            <i class="bi bi-bag"></i>
+            <span id="cart-counter" class="counter">0</span>
+        </div>
+    </header>
+
+
+    <main>
+        <section class="products">
+            <h2 id="category-title">Todos los Productos</h2>
+            <!-- Spinner -->
+            <div id="loading-spinner" class="spinner"></div>
+            <!-- Contenedor dinámico de JS -->
+            <div id="product-container" class="grid-container"></div>
+        </section>
+    </main>
+
+
+    <div class="cart-overlay" id="cart-overlay">
+        <aside class="cart-modal">
+            <div class="cart-header">
+                <h2>Tu Carrito</h2>
+                <button id="close-cart" class="close-btn"><i class="bi bi-x-lg"></i></button>
+            </div>
+
+            <div class="cart-items" id="cart-items-container">
+
+            </div>
+
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cart-total-price">$0</span>
+                </div>
+                <button id="checkout-btn" class="checkout-btn" disabled>Proceder al Pago</button>
+                <button id="empty-cart-btn" class="empty-btn">Vaciar Carrito</button>
+            </div>
+        </aside>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
